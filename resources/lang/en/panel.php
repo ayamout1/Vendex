@@ -1,5 +1,5 @@
 <?php
 
 return [
-    'site_title' => 'mdvendor',
+    'site_title' => 'Vendex',
 ];

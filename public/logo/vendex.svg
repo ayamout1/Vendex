@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 441 85" width="441" height="85" role="img" aria-label="Vendex">
+  <title>Vendex</title>
+  <text x="220.5" y="62" text-anchor="middle"
+        font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="64" font-weight="700" letter-spacing="6">
+    <tspan fill="#ffffff">VENDE</tspan><tspan fill="#ebac2a">X</tspan>
+  </text>
+  <rect x="120" y="74" width="201" height="3" rx="1.5" fill="#ebac2a" opacity="0.85"/>
+</svg>

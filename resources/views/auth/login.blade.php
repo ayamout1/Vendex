@@ -11,7 +11,7 @@
                 <img src="/logo/logo.png" style="margin-top: 7%;"/>
             </a>
             <div class=".justify-content-center">
-                <img  src="/logo/vendorlookup.png"/>
+                <img src="/logo/vendex.svg" alt="{{ config('app.name') }}" width="441" height="85"/>
             </div>
         </div>
     </div>
